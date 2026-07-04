@@ -1,0 +1,76 @@
+body {
+    background-color: #f4f6f9;
+}
+
+/* ---------- Login Page ---------- */
+.login-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #4e73df 0%, #1cc88a 100%);
+}
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    border: none;
+    border-radius: 14px;
+}
+.login-icon {
+    font-size: 2.5rem;
+}
+
+/* ---------- Layout ---------- */
+.wrapper {
+    min-height: 100vh;
+}
+.sidebar {
+    width: 240px;
+    min-height: 100vh;
+    position: sticky;
+    top: 0;
+}
+.sidebar .nav-link {
+    border-radius: 8px;
+    margin-bottom: 4px;
+    opacity: .85;
+}
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background-color: rgba(255,255,255,0.15);
+    opacity: 1;
+}
+.content {
+    min-width: 0;
+}
+
+@media (max-width: 767px) {
+    .sidebar {
+        position: fixed;
+        left: -240px;
+        z-index: 1050;
+        transition: left .25s ease;
+    }
+    .sidebar.show {
+        left: 0;
+    }
+}
+
+/* ---------- Kartu Statistik ---------- */
+.stat-card {
+    border: none;
+    border-radius: 14px;
+    color: #fff;
+}
+.stat-card .stat-icon {
+    font-size: 2rem;
+    opacity: .8;
+}
+.bg-blue { background: linear-gradient(135deg,#4e73df,#3b5fd1); }
+.bg-green { background: linear-gradient(135deg,#1cc88a,#17a673); }
+.bg-orange { background: linear-gradient(135deg,#f6c23e,#dda20a); }
+.bg-red { background: linear-gradient(135deg,#e74a3b,#c0392b); }
+
+.badge-gizi-baik { background-color:#1cc88a; }
+.badge-gizi-kurang { background-color:#f6c23e; color:#212529; }
+.badge-gizi-buruk { background-color:#e74a3b; }
+.badge-gizi-lebih { background-color:#36b9cc; }
+.badge-stunting { background-color:#858796; }
+.badge-normal { background-color:#4e73df; }
